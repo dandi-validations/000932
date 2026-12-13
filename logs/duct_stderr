@@ -1,0 +1,270 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:23:53,005 [    INFO] Validating 238 files
+2026-12-13 04:24:02,938 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:03,008 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:03,029 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:03,354 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:03,737 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:03,778 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:04,116 [    INFO] [1/238] sub-Pig5/sub-Pig5_ses-20230112T130825_ecephys.nwb: 4 issues
+2026-12-13 04:24:04,225 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:04,244 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:24:04,507 [    INFO] [2/238] sub-Pig5/sub-Pig5_ses-20230112T120132_ecephys.nwb: 4 issues
+2026-12-13 04:24:04,515 [    INFO] [3/238] sub-Pig5/sub-Pig5_ses-20230112T103616_ecephys.nwb: 4 issues
+2026-12-13 04:24:04,679 [    INFO] [4/238] sub-Pig5/sub-Pig5_ses-20230112T115150_ecephys.nwb: 4 issues
+2026-12-13 04:24:04,838 [    INFO] [5/238] sub-Pig5/sub-Pig5_ses-20230112T131225_ecephys.nwb: 4 issues
+2026-12-13 04:24:05,079 [    INFO] [6/238] sub-Pig5/sub-Pig5_ses-20230112T131025_ecephys.nwb: 4 issues
+2026-12-13 04:24:05,660 [    INFO] [7/238] sub-Pig5/sub-Pig5_ses-20230112T110237_ecephys.nwb: 4 issues
+2026-12-13 04:24:05,694 [    INFO] [8/238] sub-Pig5/sub-Pig5_ses-20230112T125652_ecephys.nwb: 4 issues
+2026-12-13 04:24:07,401 [    INFO] [9/238] sub-Pig5/sub-Pig5_ses-20230112T131525_ecephys.nwb: 4 issues
+2026-12-13 04:24:07,968 [    INFO] [10/238] sub-Pig5/sub-Pig5_ses-20230112T130625_ecephys.nwb: 4 issues
+2026-12-13 04:24:08,106 [    INFO] [11/238] sub-Pig5/sub-Pig5_ses-20230112T131425_ecephys.nwb: 4 issues
+2026-12-13 04:24:08,381 [    INFO] [12/238] sub-Pig5/sub-Pig5_ses-20230112T131125_ecephys.nwb: 4 issues
+2026-12-13 04:24:08,404 [    INFO] [13/238] sub-Pig5/sub-Pig5_ses-20230113T102248_ecephys.nwb: 4 issues
+2026-12-13 04:24:08,563 [    INFO] [14/238] sub-Pig5/sub-Pig5_ses-20230112T114824_ecephys.nwb: 4 issues
+2026-12-13 04:24:09,057 [    INFO] [15/238] sub-Pig5/sub-Pig5_ses-20230112T135922_ecephys.nwb: 4 issues
+2026-12-13 04:24:09,101 [    INFO] [16/238] sub-Pig5/sub-Pig5_ses-20230112T131325_ecephys.nwb: 4 issues
+2026-12-13 04:24:10,694 [    INFO] [17/238] sub-Pig5/sub-Pig5_ses-20230112T130725_ecephys.nwb: 4 issues
+2026-12-13 04:24:11,343 [    INFO] [18/238] sub-Pig5/sub-Pig5_ses-20230112T140222_ecephys.nwb: 4 issues
+2026-12-13 04:24:11,360 [    INFO] [19/238] sub-Pig5/sub-Pig5_ses-20230112T112012_ecephys.nwb: 4 issues
+2026-12-13 04:24:12,064 [    INFO] [20/238] sub-Pig5/sub-Pig5_ses-20230112T140322_ecephys.nwb: 4 issues
+2026-12-13 04:24:12,159 [    INFO] [21/238] sub-Pig5/sub-Pig5_ses-20230112T140122_ecephys.nwb: 4 issues
+2026-12-13 04:24:12,227 [    INFO] [22/238] sub-Pig5/sub-Pig5_ses-20230112T125752_ecephys.nwb: 4 issues
+2026-12-13 04:24:12,267 [    INFO] [23/238] sub-Pig5/sub-Pig5_ses-20230112T140022_ecephys.nwb: 4 issues
+2026-12-13 04:24:12,457 [    INFO] [24/238] sub-Pig5/sub-Pig5_ses-20230112T115557_ecephys.nwb: 4 issues
+2026-12-13 04:24:14,132 [    INFO] [25/238] sub-Pig5/sub-Pig5_ses-20230112T112736_ecephys.nwb: 4 issues
+2026-12-13 04:24:14,518 [    INFO] [26/238] sub-Pig5/sub-Pig5_ses-20230112T125852_ecephys.nwb: 4 issues
+2026-12-13 04:24:14,614 [    INFO] [27/238] sub-Pig5/sub-Pig5_ses-20230112T130925_ecephys.nwb: 4 issues
+2026-12-13 04:24:15,286 [    INFO] [28/238] sub-Pig5/sub-Pig5_ses-20230112T131625_ecephys.nwb: 4 issues
+2026-12-13 04:24:15,678 [    INFO] [29/238] sub-Pig5/sub-Pig5_ses-20230113T102915_ecephys.nwb: 4 issues
+2026-12-13 04:24:17,647 [    INFO] [30/238] sub-Rat1/sub-Rat1_ses-20220415T130306_ecephys.nwb: 4 issues
+2026-12-13 04:24:17,951 [    INFO] [31/238] sub-Rat1/sub-Rat1_ses-20220415T133237_ecephys.nwb: 3 issues
+2026-12-13 04:24:18,096 [    INFO] [32/238] sub-Rat1/sub-Rat1_ses-20220415T133628_ecephys.nwb: 3 issues
+2026-12-13 04:24:18,615 [    INFO] [33/238] sub-Rat5/sub-Rat5_ses-20221107T120328_ecephys.nwb: 4 issues
+2026-12-13 04:24:19,194 [    INFO] [34/238] sub-Rat5/sub-Rat5_ses-20221107T114554_ecephys.nwb: 4 issues
+2026-12-13 04:24:19,556 [    INFO] [35/238] sub-Rat1/sub-Rat1_ses-20220415T130142_ecephys.nwb: 3 issues
+2026-12-13 04:24:19,828 [    INFO] [36/238] sub-Rat1/sub-Rat1_ses-20220415T131856_ecephys.nwb: 3 issues
+2026-12-13 04:24:20,080 [    INFO] [37/238] sub-Rat1/sub-Rat1_ses-20220415T133505_ecephys.nwb: 3 issues
+2026-12-13 04:24:21,376 [    INFO] [38/238] sub-Rat5/sub-Rat5_ses-20221107T110047_ecephys.nwb: 4 issues
+2026-12-13 04:24:21,692 [    INFO] [39/238] sub-Rat5/sub-Rat5_ses-20221107T120908_ecephys.nwb: 4 issues
+2026-12-13 04:24:21,829 [    INFO] [40/238] sub-Rat5/sub-Rat5_ses-20221107T112011_ecephys.nwb: 4 issues
+2026-12-13 04:24:21,935 [    INFO] [41/238] sub-Rat5/sub-Rat5_ses-20221107T113845_ecephys.nwb: 4 issues
+2026-12-13 04:24:23,106 [    INFO] [42/238] sub-Rat5/sub-Rat5_ses-20221107T120022_ecephys.nwb: 4 issues
+2026-12-13 04:24:23,814 [    INFO] [43/238] sub-Rat5/sub-Rat5_ses-20221107T112826_ecephys.nwb: 4 issues
+2026-12-13 04:24:23,879 [    INFO] [44/238] sub-Rat5/sub-Rat5_ses-20221107T110839_ecephys.nwb: 4 issues
+2026-12-13 04:24:24,233 [    INFO] [45/238] sub-Rat5/sub-Rat5_ses-20221107T114158_ecephys.nwb: 4 issues
+2026-12-13 04:24:24,880 [    INFO] [46/238] sub-Rat5/sub-Rat5_ses-20221107T112310_ecephys.nwb: 4 issues
+2026-12-13 04:24:25,155 [    INFO] [47/238] sub-Rat5/sub-Rat5_ses-20221107T113154_ecephys.nwb: 4 issues
+2026-12-13 04:24:25,564 [    INFO] [48/238] sub-Pig3/sub-Pig3_ses-20221116T124740_ecephys.nwb: 4 issues
+2026-12-13 04:24:25,883 [    INFO] [49/238] sub-Pig3/sub-Pig3_ses-20221116T123915_ecephys.nwb: 4 issues
+2026-12-13 04:24:26,596 [    INFO] [50/238] sub-Pig3/sub-Pig3_ses-20221116T124940_ecephys.nwb: 4 issues
+2026-12-13 04:24:27,211 [    INFO] [51/238] sub-Pig3/sub-Pig3_ses-20221116T121114_ecephys.nwb: 4 issues
+2026-12-13 04:24:27,251 [    INFO] [52/238] sub-Pig3/sub-Pig3_ses-20221116T122555_ecephys.nwb: 4 issues
+2026-12-13 04:24:27,800 [    INFO] [53/238] sub-Pig3/sub-Pig3_ses-20221116T120714_ecephys.nwb: 4 issues
+2026-12-13 04:24:28,272 [    INFO] [54/238] sub-Pig3/sub-Pig3_ses-20221116T123715_ecephys.nwb: 4 issues
+2026-12-13 04:24:28,642 [    INFO] [55/238] sub-Pig3/sub-Pig3_ses-20221116T124640_ecephys.nwb: 4 issues
+2026-12-13 04:24:28,776 [    INFO] [56/238] sub-Pig3/sub-Pig3_ses-20221116T124015_ecephys.nwb: 4 issues
+2026-12-13 04:24:29,748 [    INFO] [57/238] sub-Pig3/sub-Pig3_ses-20221116T122455_ecephys.nwb: 4 issues
+2026-12-13 04:24:30,305 [    INFO] [58/238] sub-Pig3/sub-Pig3_ses-20221116T121214_ecephys.nwb: 4 issues
+2026-12-13 04:24:30,636 [    INFO] [59/238] sub-Pig3/sub-Pig3_ses-20221116T122155_ecephys.nwb: 4 issues
+2026-12-13 04:24:31,086 [    INFO] [60/238] sub-Pig3/sub-Pig3_ses-20221116T121514_ecephys.nwb: 4 issues
+2026-12-13 04:24:31,256 [    INFO] [61/238] sub-Pig3/sub-Pig3_ses-20221116T120614_ecephys.nwb: 4 issues
+2026-12-13 04:24:32,523 [    INFO] [62/238] sub-Pig3/sub-Pig3_ses-20221116T123815_ecephys.nwb: 4 issues
+2026-12-13 04:24:32,594 [    INFO] [63/238] sub-Pig3/sub-Pig3_ses-20221116T121314_ecephys.nwb: 4 issues
+2026-12-13 04:24:32,925 [    INFO] [64/238] sub-Pig3/sub-Pig3_ses-20221116T123615_ecephys.nwb: 4 issues
+2026-12-13 04:24:33,900 [    INFO] [65/238] sub-Pig3/sub-Pig3_ses-20221116T121414_ecephys.nwb: 4 issues
+2026-12-13 04:24:34,008 [    INFO] [66/238] sub-Pig3/sub-Pig3_ses-20221116T120452_ecephys.nwb: 4 issues
+2026-12-13 04:24:34,089 [    INFO] [67/238] sub-Pig3/sub-Pig3_ses-20221116T120914_ecephys.nwb: 4 issues
+2026-12-13 04:24:34,465 [    INFO] [68/238] sub-Pig3/sub-Pig3_ses-20221116T122255_ecephys.nwb: 4 issues
+2026-12-13 04:24:34,750 [    INFO] [69/238] sub-Pig3/sub-Pig3_ses-20221116T125040_ecephys.nwb: 4 issues
+2026-12-13 04:24:36,094 [    INFO] [70/238] sub-Pig3/sub-Pig3_ses-20221116T124840_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,323 [    INFO] [71/238] sub-Pig4/sub-Pig4_ses-20221118T142224_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,482 [    INFO] [72/238] sub-Pig3/sub-Pig3_ses-20221116T121014_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,748 [    INFO] [73/238] sub-Pig4/sub-Pig4_ses-20221118T130917_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,807 [    INFO] [74/238] sub-Pig3/sub-Pig3_ses-20221116T120814_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,905 [    INFO] [75/238] sub-Pig3/sub-Pig3_ses-20221116T122355_ecephys.nwb: 4 issues
+2026-12-13 04:24:37,994 [    INFO] [76/238] sub-Pig4/sub-Pig4_ses-20221118T132110_ecephys.nwb: 4 issues
+2026-12-13 04:24:38,537 [    INFO] [77/238] sub-Pig4/sub-Pig4_ses-20221118T141724_ecephys.nwb: 4 issues
+2026-12-13 04:24:39,808 [    INFO] [78/238] sub-Pig4/sub-Pig4_ses-20221118T114040_ecephys.nwb: 4 issues
+2026-12-13 04:24:40,593 [    INFO] [79/238] sub-Pig4/sub-Pig4_ses-20221118T132310_ecephys.nwb: 4 issues
+2026-12-13 04:24:41,102 [    INFO] [80/238] sub-Pig4/sub-Pig4_ses-20221118T130707_ecephys.nwb: 4 issues
+2026-12-13 04:24:41,716 [    INFO] [81/238] sub-Pig4/sub-Pig4_ses-20221118T115444_ecephys.nwb: 4 issues
+2026-12-13 04:24:41,831 [    INFO] [82/238] sub-Pig4/sub-Pig4_ses-20221118T130326_ecephys.nwb: 4 issues
+2026-12-13 04:24:41,874 [    INFO] [83/238] sub-Pig4/sub-Pig4_ses-20221118T130226_ecephys.nwb: 4 issues
+2026-12-13 04:24:41,948 [    INFO] [84/238] sub-Pig4/sub-Pig4_ses-20221118T142024_ecephys.nwb: 4 issues
+2026-12-13 04:24:42,437 [    INFO] [85/238] sub-Pig4/sub-Pig4_ses-20221118T141824_ecephys.nwb: 4 issues
+2026-12-13 04:24:43,728 [    INFO] [86/238] sub-Pig4/sub-Pig4_ses-20221118T142124_ecephys.nwb: 4 issues
+2026-12-13 04:24:44,584 [    INFO] [87/238] sub-Pig4/sub-Pig4_ses-20221118T122523_ecephys.nwb: 4 issues
+2026-12-13 04:24:44,683 [    INFO] [88/238] sub-Pig4/sub-Pig4_ses-20221118T132210_ecephys.nwb: 4 issues
+2026-12-13 04:24:45,933 [    INFO] [89/238] sub-Pig4/sub-Pig4_ses-20221118T120508_ecephys.nwb: 4 issues
+2026-12-13 04:24:46,035 [    INFO] [90/238] sub-Pig4/sub-Pig4_ses-20221118T120608_ecephys.nwb: 4 issues
+2026-12-13 04:24:46,081 [    INFO] [91/238] sub-Pig4/sub-Pig4_ses-20221118T122623_ecephys.nwb: 4 issues
+2026-12-13 04:24:46,261 [    INFO] [92/238] sub-Pig4/sub-Pig4_ses-20221118T131017_ecephys.nwb: 4 issues
+2026-12-13 04:24:47,509 [    INFO] [93/238] sub-Pig4/sub-Pig4_ses-20221118T113348_ecephys.nwb: 4 issues
+2026-12-13 04:24:47,563 [    INFO] [94/238] sub-Pig4/sub-Pig4_ses-20221118T141523_ecephys.nwb: 4 issues
+2026-12-13 04:24:48,158 [    INFO] [95/238] sub-Pig4/sub-Pig4_ses-20221118T130607_ecephys.nwb: 4 issues
+2026-12-13 04:24:48,469 [    INFO] [96/238] sub-Pig4/sub-Pig4_ses-20221118T113940_ecephys.nwb: 4 issues
+2026-12-13 04:24:49,535 [    INFO] [97/238] sub-Pig4/sub-Pig4_ses-20221118T141924_ecephys.nwb: 4 issues
+2026-12-13 04:24:51,133 [    INFO] [98/238] sub-Pig4/sub-Pig4_ses-20221118T141624_ecephys.nwb: 4 issues
+2026-12-13 04:24:51,412 [    INFO] [99/238] sub-Pig4/sub-Pig4_ses-20221118T132010_ecephys.nwb: 4 issues
+2026-12-13 04:24:51,515 [    INFO] [100/238] sub-Rat4/sub-Rat4_ses-20221031T125437_ecephys.nwb: 4 issues
+2026-12-13 04:24:51,526 [    INFO] [101/238] sub-Pig4/sub-Pig4_ses-20221118T115344_ecephys.nwb: 4 issues
+2026-12-13 04:24:51,737 [    INFO] [102/238] sub-Rat4/sub-Rat4_ses-20221031T124631_ecephys.nwb: 4 issues
+2026-12-13 04:24:52,041 [    INFO] [103/238] sub-Rat4/sub-Rat4_ses-20221031T124948_ecephys.nwb: 4 issues
+2026-12-13 04:24:54,393 [    INFO] [104/238] sub-Pig4/sub-Pig4_ses-20221118T113248_ecephys.nwb: 4 issues
+2026-12-13 04:24:55,056 [    INFO] [105/238] sub-Rat4/sub-Rat4_ses-20221031T125728_ecephys.nwb: 4 issues
+2026-12-13 04:24:55,082 [    INFO] [106/238] sub-Rat4/sub-Rat4_ses-20221031T131250_ecephys.nwb: OK
+2026-12-13 04:24:55,105 [    INFO] [107/238] sub-Rat4/sub-Rat4_ses-20221031T123009_ecephys.nwb: 4 issues
+2026-12-13 04:24:56,686 [    INFO] [108/238] sub-Rat4/sub-Rat4_ses-20221031T131400_ecephys.nwb: OK
+2026-12-13 04:24:57,045 [    INFO] [109/238] sub-Rat4/sub-Rat4_ses-20221031T131032_ecephys.nwb: 4 issues
+2026-12-13 04:24:58,763 [    INFO] [110/238] sub-Rat4/sub-Rat4_ses-20221031T123915_ecephys.nwb: 4 issues
+2026-12-13 04:25:00,346 [    INFO] [111/238] sub-Rat4/sub-Rat4_ses-20221031T131509_ecephys.nwb: OK
+2026-12-13 04:25:00,423 [    INFO] [112/238] sub-Rat4/sub-Rat4_ses-20221031T130825_ecephys.nwb: 4 issues
+2026-12-13 04:25:00,446 [    INFO] [113/238] sub-Rat4/sub-Rat4_ses-20221031T124341_ecephys.nwb: 4 issues
+2026-12-13 04:25:00,470 [    INFO] [114/238] sub-Rat4/sub-Rat4_ses-20221031T131850_ecephys.nwb: OK
+2026-12-13 04:25:00,648 [    INFO] [115/238] sub-Rat4/sub-Rat4_ses-20221031T131141_ecephys.nwb: OK
+2026-12-13 04:25:01,238 [    INFO] [116/238] sub-Rat4/sub-Rat4_ses-20221031T123605_ecephys.nwb: 4 issues
+2026-12-13 04:25:03,360 [    INFO] [117/238] sub-Rat4/sub-Rat4_ses-20221031T131732_ecephys.nwb: OK
+2026-12-13 04:25:03,738 [    INFO] [118/238] sub-Rat2/sub-Rat2_ses-20220603T153639_ecephys.nwb: 3 issues
+2026-12-13 04:25:03,876 [    INFO] [119/238] sub-Rat2/sub-Rat2_ses-20220603T153539_ecephys.nwb: 3 issues
+2026-12-13 04:25:04,127 [    INFO] [120/238] sub-Rat2/sub-Rat2_ses-20220603T151629_ecephys.nwb: 3 issues
+2026-12-13 04:25:04,141 [    INFO] [121/238] sub-Rat4/sub-Rat4_ses-20221031T125955_ecephys.nwb: 4 issues
+2026-12-13 04:25:04,296 [    INFO] [122/238] sub-Rat2/sub-Rat2_ses-20220603T153439_ecephys.nwb: 3 issues
+2026-12-13 04:25:04,358 [    INFO] [123/238] sub-Rat4/sub-Rat4_ses-20221031T131619_ecephys.nwb: OK
+2026-12-13 04:25:04,411 [    INFO] [124/238] sub-Rat2/sub-Rat2_ses-20220603T154339_ecephys.nwb: 3 issues
+2026-12-13 04:25:06,756 [    INFO] [125/238] sub-Rat2/sub-Rat2_ses-20220603T153339_ecephys.nwb: 3 issues
+2026-12-13 04:25:07,156 [    INFO] [126/238] sub-Rat2/sub-Rat2_ses-20220603T153039_ecephys.nwb: 3 issues
+2026-12-13 04:25:07,168 [    INFO] [127/238] sub-Rat2/sub-Rat2_ses-20220603T154439_ecephys.nwb: 3 issues
+2026-12-13 04:25:07,745 [    INFO] [128/238] sub-Rat2/sub-Rat2_ses-20220603T152207_ecephys.nwb: 3 issues
+2026-12-13 04:25:07,770 [    INFO] [129/238] sub-Rat2/sub-Rat2_ses-20220603T154239_ecephys.nwb: 3 issues
+2026-12-13 04:25:07,927 [    INFO] [130/238] sub-Rat2/sub-Rat2_ses-20220603T154039_ecephys.nwb: 3 issues
+2026-12-13 04:25:08,129 [    INFO] [131/238] sub-Rat2/sub-Rat2_ses-20220603T152939_ecephys.nwb: 3 issues
+2026-12-13 04:25:10,316 [    INFO] [132/238] sub-Rat2/sub-Rat2_ses-20220603T153739_ecephys.nwb: 3 issues
+2026-12-13 04:25:10,524 [    INFO] [133/238] sub-Rat2/sub-Rat2_ses-20220603T151440_ecephys.nwb: 3 issues
+2026-12-13 04:25:10,540 [    INFO] [134/238] sub-Rat2/sub-Rat2_ses-20220603T154139_ecephys.nwb: 3 issues
+2026-12-13 04:25:10,659 [    INFO] [135/238] sub-Rat2/sub-Rat2_ses-20220603T153239_ecephys.nwb: 3 issues
+2026-12-13 04:25:11,320 [    INFO] [136/238] sub-Rat2/sub-Rat2_ses-20220603T153939_ecephys.nwb: 3 issues
+2026-12-13 04:25:11,338 [    INFO] [137/238] sub-Rat2/sub-Rat2_ses-20220603T151805_ecephys.nwb: 3 issues
+2026-12-13 04:25:11,378 [    INFO] [138/238] sub-Rat2/sub-Rat2_ses-20220603T153839_ecephys.nwb: 3 issues
+2026-12-13 04:25:11,565 [    INFO] [139/238] sub-Rat2/sub-Rat2_ses-20220603T152107_ecephys.nwb: 3 issues
+2026-12-13 04:25:14,039 [    INFO] [140/238] sub-Rat2/sub-Rat2_ses-20220603T153139_ecephys.nwb: 3 issues
+2026-12-13 04:25:14,300 [    INFO] [141/238] sub-Rat6/sub-Rat6_ses-20221109T123114_ecephys.nwb: 4 issues
+2026-12-13 04:25:14,403 [    INFO] [142/238] sub-Rat6/sub-Rat6_ses-20221109T123914_ecephys.nwb: 4 issues
+2026-12-13 04:25:14,503 [    INFO] [143/238] sub-Rat6/sub-Rat6_ses-20221109T115602_ecephys.nwb: 4 issues
+2026-12-13 04:25:14,726 [    INFO] [144/238] sub-Rat6/sub-Rat6_ses-20221109T124014_ecephys.nwb: 4 issues
+2026-12-13 04:25:14,941 [    INFO] [145/238] sub-Rat6/sub-Rat6_ses-20221109T123514_ecephys.nwb: 4 issues
+2026-12-13 04:25:15,254 [    INFO] [146/238] sub-Rat6/sub-Rat6_ses-20221109T123414_ecephys.nwb: 4 issues
+2026-12-13 04:25:15,623 [    INFO] [147/238] sub-Rat6/sub-Rat6_ses-20221109T122313_ecephys.nwb: 4 issues
+2026-12-13 04:25:17,690 [    INFO] [148/238] sub-Rat6/sub-Rat6_ses-20221109T122614_ecephys.nwb: 4 issues
+2026-12-13 04:25:17,904 [    INFO] [149/238] sub-Rat6/sub-Rat6_ses-20221109T122413_ecephys.nwb: 4 issues
+2026-12-13 04:25:17,986 [    INFO] [150/238] sub-Rat6/sub-Rat6_ses-20221109T123314_ecephys.nwb: 4 issues
+2026-12-13 04:25:18,142 [    INFO] [151/238] sub-Rat6/sub-Rat6_ses-20221109T122513_ecephys.nwb: 4 issues
+2026-12-13 04:25:18,534 [    INFO] [152/238] sub-Rat6/sub-Rat6_ses-20221109T122914_ecephys.nwb: 4 issues
+2026-12-13 04:25:18,728 [    INFO] [153/238] sub-Rat6/sub-Rat6_ses-20221109T122714_ecephys.nwb: 4 issues
+2026-12-13 04:25:19,224 [    INFO] [154/238] sub-Rat6/sub-Rat6_ses-20221109T122213_ecephys.nwb: 4 issues
+2026-12-13 04:25:20,120 [    INFO] [155/238] sub-Rat6/sub-Rat6_ses-20221109T120507_ecephys.nwb: 4 issues
+2026-12-13 04:25:21,306 [    INFO] [156/238] sub-Rat6/sub-Rat6_ses-20221109T123014_ecephys.nwb: 4 issues
+2026-12-13 04:25:21,601 [    INFO] [157/238] sub-Rat6/sub-Rat6_ses-20221109T123614_ecephys.nwb: 4 issues
+2026-12-13 04:25:21,677 [    INFO] [158/238] sub-Rat6/sub-Rat6_ses-20221109T122814_ecephys.nwb: 4 issues
+2026-12-13 04:25:21,784 [    INFO] [159/238] sub-Rat6/sub-Rat6_ses-20221109T123214_ecephys.nwb: 4 issues
+2026-12-13 04:25:23,619 [    INFO] [160/238] sub-Rat6/sub-Rat6_ses-20221109T123714_ecephys.nwb: 4 issues
+2026-12-13 04:25:23,709 [    INFO] [161/238] sub-Rat6/sub-Rat6_ses-20221109T123814_ecephys.nwb: 4 issues
+2026-12-13 04:25:23,878 [    INFO] [162/238] sub-Rat3/sub-Rat3_ses-20220609T150254_ecephys.nwb: 3 issues
+2026-12-13 04:25:24,148 [    INFO] [163/238] sub-Rat3/sub-Rat3_ses-20220609T145854_ecephys.nwb: 3 issues
+2026-12-13 04:25:24,817 [    INFO] [164/238] sub-Rat3/sub-Rat3_ses-20220609T150554_ecephys.nwb: 3 issues
+2026-12-13 04:25:25,308 [    INFO] [165/238] sub-Rat3/sub-Rat3_ses-20220609T145554_ecephys.nwb: 3 issues
+2026-12-13 04:25:25,347 [    INFO] [166/238] sub-Rat3/sub-Rat3_ses-20220609T150954_ecephys.nwb: 3 issues
+2026-12-13 04:25:25,473 [    INFO] [167/238] sub-Rat3/sub-Rat3_ses-20220609T145054_ecephys.nwb: 3 issues
+2026-12-13 04:25:27,417 [    INFO] [168/238] sub-Rat3/sub-Rat3_ses-20220609T144754_ecephys.nwb: 3 issues
+2026-12-13 04:25:27,440 [    INFO] [169/238] sub-Rat3/sub-Rat3_ses-20220609T145654_ecephys.nwb: 3 issues
+2026-12-13 04:25:27,491 [    INFO] [170/238] sub-Rat3/sub-Rat3_ses-20220609T150454_ecephys.nwb: 3 issues
+2026-12-13 04:25:27,624 [    INFO] [171/238] sub-Rat3/sub-Rat3_ses-20220609T150654_ecephys.nwb: 3 issues
+2026-12-13 04:25:28,175 [    INFO] [172/238] sub-Rat3/sub-Rat3_ses-20220609T145254_ecephys.nwb: 3 issues
+2026-12-13 04:25:28,365 [    INFO] [173/238] sub-Rat3/sub-Rat3_ses-20220609T150854_ecephys.nwb: 3 issues
+2026-12-13 04:25:29,150 [    INFO] [174/238] sub-Rat3/sub-Rat3_ses-20220609T144154_ecephys.nwb: 3 issues
+2026-12-13 04:25:29,369 [    INFO] [175/238] sub-Rat3/sub-Rat3_ses-20220609T144454_ecephys.nwb: 3 issues
+2026-12-13 04:25:30,936 [    INFO] [176/238] sub-Rat3/sub-Rat3_ses-20220609T150054_ecephys.nwb: 3 issues
+2026-12-13 04:25:31,038 [    INFO] [177/238] sub-Rat3/sub-Rat3_ses-20220609T150154_ecephys.nwb: 3 issues
+2026-12-13 04:25:31,125 [    INFO] [178/238] sub-Rat3/sub-Rat3_ses-20220609T150754_ecephys.nwb: 3 issues
+2026-12-13 04:25:31,232 [    INFO] [179/238] sub-Rat3/sub-Rat3_ses-20220609T144854_ecephys.nwb: 3 issues
+2026-12-13 04:25:31,773 [    INFO] [180/238] sub-Rat3/sub-Rat3_ses-20220609T145954_ecephys.nwb: 3 issues
+2026-12-13 04:25:31,898 [    INFO] [181/238] sub-Rat3/sub-Rat3_ses-20220609T145454_ecephys.nwb: 3 issues
+2026-12-13 04:25:32,850 [    INFO] [182/238] sub-Rat3/sub-Rat3_ses-20220609T150354_ecephys.nwb: 3 issues
+2026-12-13 04:25:33,491 [    INFO] [183/238] sub-Rat3/sub-Rat3_ses-20220609T145754_ecephys.nwb: 3 issues
+2026-12-13 04:25:34,127 [    INFO] [184/238] sub-Rat3/sub-Rat3_ses-20220609T144954_ecephys.nwb: 3 issues
+2026-12-13 04:25:34,287 [    INFO] [185/238] sub-Rat3/sub-Rat3_ses-20220609T144054_ecephys.nwb: 3 issues
+2026-12-13 04:25:34,341 [    INFO] [186/238] sub-Rat3/sub-Rat3_ses-20220609T144354_ecephys.nwb: 3 issues
+2026-12-13 04:25:35,005 [    INFO] [187/238] sub-Rat3/sub-Rat3_ses-20220609T144254_ecephys.nwb: 3 issues
+2026-12-13 04:25:35,459 [    INFO] [188/238] sub-Rat3/sub-Rat3_ses-20220609T144554_ecephys.nwb: 3 issues
+2026-12-13 04:25:35,511 [    INFO] [189/238] sub-Rat3/sub-Rat3_ses-20220609T145354_ecephys.nwb: 3 issues
+2026-12-13 04:25:36,556 [    INFO] [190/238] sub-Rat3/sub-Rat3_ses-20220609T144654_ecephys.nwb: 3 issues
+2026-12-13 04:25:36,902 [    INFO] [191/238] sub-Rat3/sub-Rat3_ses-20220609T145154_ecephys.nwb: 3 issues
+2026-12-13 04:25:37,325 [    INFO] [192/238] sub-Pig6/sub-Pig6_ses-20230113T123020_ecephys.nwb: 4 issues
+2026-12-13 04:25:37,493 [    INFO] [193/238] sub-Rat3/sub-Rat3_ses-20220609T151054_ecephys.nwb: 3 issues
+2026-12-13 04:25:37,929 [    INFO] [194/238] sub-Pig6/sub-Pig6_ses-20230113T123510_ecephys.nwb: 4 issues
+2026-12-13 04:25:38,730 [    INFO] [195/238] sub-Pig6/sub-Pig6_ses-20230113T124415_ecephys.nwb: OK
+2026-12-13 04:25:39,127 [    INFO] [196/238] sub-Pig6/sub-Pig6_ses-20230113T122420_ecephys.nwb: 4 issues
+2026-12-13 04:25:39,188 [    INFO] [197/238] sub-Pig6/sub-Pig6_ses-20230113T124258_ecephys.nwb: OK
+2026-12-13 04:25:39,479 [    INFO] [198/238] sub-Pig6/sub-Pig6_ses-20230113T132239_ecephys.nwb: 4 issues
+2026-12-13 04:25:40,496 [    INFO] [199/238] sub-Pig6/sub-Pig6_ses-20230113T122320_ecephys.nwb: 4 issues
+2026-12-13 04:25:41,032 [    INFO] [200/238] sub-Pig6/sub-Pig6_ses-20230113T114206_ecephys.nwb: 4 issues
+2026-12-13 04:25:41,051 [    INFO] [201/238] sub-Pig6/sub-Pig6_ses-20230113T115620_ecephys.nwb: 4 issues
+2026-12-13 04:25:41,811 [    INFO] [202/238] sub-Pig6/sub-Pig6_ses-20230113T132039_ecephys.nwb: 4 issues
+2026-12-13 04:25:41,830 [    INFO] [203/238] sub-Pig6/sub-Pig6_ses-20230113T122220_ecephys.nwb: 4 issues
+2026-12-13 04:25:42,598 [    INFO] [204/238] sub-Pig6/sub-Pig6_ses-20230113T132139_ecephys.nwb: 4 issues
+2026-12-13 04:25:42,865 [    INFO] [205/238] sub-Pig6/sub-Pig6_ses-20230113T115151_ecephys.nwb: 4 issues
+2026-12-13 04:25:43,215 [    INFO] [206/238] sub-Pig6/sub-Pig6_ses-20230113T123744_ecephys.nwb: OK
+2026-12-13 04:25:43,566 [    INFO] [207/238] sub-Pig6/sub-Pig6_ses-20230113T132339_ecephys.nwb: 4 issues
+2026-12-13 04:25:44,384 [    INFO] [208/238] sub-Pig6/sub-Pig6_ses-20230113T114502_ecephys.nwb: 4 issues
+2026-12-13 04:25:44,509 [    INFO] [209/238] sub-Pig6/sub-Pig6_ses-20230113T122720_ecephys.nwb: 4 issues
+2026-12-13 04:25:44,976 [    INFO] [210/238] sub-Pig6/sub-Pig6_ses-20230113T131939_ecephys.nwb: 4 issues
+2026-12-13 04:25:45,364 [    INFO] [211/238] sub-Pig6/sub-Pig6_ses-20230113T122920_ecephys.nwb: 4 issues
+2026-12-13 04:25:46,050 [    INFO] [212/238] sub-Pig6/sub-Pig6_ses-20230113T123355_ecephys.nwb: 4 issues
+2026-12-13 04:25:46,544 [    INFO] [213/238] sub-Pig6/sub-Pig6_ses-20230113T113411_ecephys.nwb: 4 issues
+2026-12-13 04:25:46,722 [    INFO] [214/238] sub-Pig6/sub-Pig6_ses-20230113T102915_ecephys.nwb: 4 issues
+2026-12-13 04:25:46,864 [    INFO] [215/238] sub-Pig6/sub-Pig6_ses-20230113T123241_ecephys.nwb: 4 issues
+2026-12-13 04:25:47,368 [    INFO] [216/238] sub-Pig6/sub-Pig6_ses-20230113T131839_ecephys.nwb: 4 issues
+2026-12-13 04:25:47,986 [    INFO] [217/238] sub-Pig6/sub-Pig6_ses-20230113T110652_ecephys.nwb: 4 issues
+2026-12-13 04:25:48,609 [    INFO] [218/238] sub-Pig6/sub-Pig6_ses-20230113T111302_ecephys.nwb: 4 issues
+2026-12-13 04:25:48,667 [    INFO] [219/238] sub-Pig6/sub-Pig6_ses-20230113T110214_ecephys.nwb: 4 issues
+2026-12-13 04:25:49,233 [    INFO] [220/238] sub-Pig6/sub-Pig6_ses-20230113T132639_ecephys.nwb: 4 issues
+2026-12-13 04:25:49,559 [    INFO] [221/238] sub-Pig6/sub-Pig6_ses-20230113T122820_ecephys.nwb: 4 issues
+2026-12-13 04:25:49,940 [    INFO] [222/238] sub-Pig6/sub-Pig6_ses-20230113T111828_ecephys.nwb: 4 issues
+2026-12-13 04:25:50,576 [    INFO] [223/238] sub-Pig6/sub-Pig6_ses-20230113T112539_ecephys.nwb: 4 issues
+2026-12-13 04:25:51,188 [    INFO] [224/238] sub-Pig6/sub-Pig6_ses-20230113T105624_ecephys.nwb: OK
+2026-12-13 04:25:51,222 [    INFO] [225/238] sub-Pig6/sub-Pig6_ses-20230113T132539_ecephys.nwb: 4 issues
+2026-12-13 04:25:51,980 [    INFO] [226/238] sub-Pig6/sub-Pig6_ses-20230113T132439_ecephys.nwb: 4 issues
+2026-12-13 04:25:52,243 [    INFO] [227/238] sub-Pig6/sub-Pig6_ses-20230113T122120_ecephys.nwb: 4 issues
+2026-12-13 04:25:52,750 [    INFO] [228/238] sub-Pig6/sub-Pig6_ses-20230113T124533_ecephys.nwb: OK
+2026-12-13 04:25:53,279 [    INFO] [229/238] sub-Pig6/sub-Pig6_ses-20230113T122019_ecephys.nwb: 4 issues
+2026-12-13 04:25:53,465 [    INFO] [230/238] sub-Pig6/sub-Pig6_ses-20230113T123126_ecephys.nwb: 4 issues
+2026-12-13 04:25:53,986 [    INFO] [231/238] sub-Pig6/sub-Pig6_ses-20230113T122620_ecephys.nwb: 4 issues
+2026-12-13 04:25:54,720 [    INFO] [232/238] sub-Pig6/sub-Pig6_ses-20230113T102248_ecephys.nwb: 4 issues
+2026-12-13 04:25:54,782 [    INFO] [233/238] sub-Pig6/sub-Pig6_ses-20230113T124021_ecephys.nwb: OK
+2026-12-13 04:25:55,454 [    INFO] [234/238] sub-Pig6/sub-Pig6_ses-20230113T122520_ecephys.nwb: 4 issues
+2026-12-13 04:25:55,916 [    INFO] [235/238] sub-Pig6/sub-Pig6_ses-20230113T123903_ecephys.nwb: OK
+2026-12-13 04:25:55,990 [    INFO] [236/238] sub-Pig6/sub-Pig6_ses-20230113T124139_ecephys.nwb: OK
+2026-12-13 04:25:56,735 [    INFO] [237/238] sub-Pig6/sub-Pig6_ses-20230113T112213_ecephys.nwb: 4 issues
+2026-12-13 04:25:56,792 [    INFO] [238/238] sub-Pig6/sub-Pig6_ses-20230113T123625_ecephys.nwb: 4 issues
+2026-12-13 04:25:58,168 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1073
+By severity:
+  WARNING: 835
+  INFO: 238
+By validator:
+  nwbinspector: 835
+  dandi: 238
+By standard:
+  N/A: 835
+  DANDI-LAYOUT: 238
+2026-12-13 04:25:58,171 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.23.51Z-3927.log
+2026-12-13 04:25:59,028 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.25.59Z-56050.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
