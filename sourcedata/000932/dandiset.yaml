@@ -1,0 +1,67 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.6/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+acknowledgement: ''
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Tchoe, Youngbin (2024) An electroencephalogram microdisplay to visualize
+  neuronal activity on the brain surface (Version draft) [Data set]. DANDI archive.
+  https://dandiarchive.org/dandiset/000932/draft
+contributor:
+- affiliation: []
+  email: ybtchoe@gmail.com
+  includeInCitation: true
+  name: Tchoe, Youngbin
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2024-03-05T15:48:35.030063+00:00'
+description: These datasets contain electrocorticography recordings from the brains
+  of pigs and rats, utilizing a 1024-channel intracranial electroencephalography (iEEG)
+  microdisplay. These recordings were obtained from animals that participated in the
+  study documented in the paper titled 'An electroencephalogram microdisplay to visualize
+  neuronal activity on the brain surface'. The data includes noise that can be filtered
+  out. For detailed instructions on this process, please consult the accompanying
+  journal article.
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: UCSD Institutional Animal Care and Use Committee protocol S16020
+  schemaKey: EthicsApproval
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: UCSD Institutional Animal Care and Use Committee protocol S19030
+  schemaKey: EthicsApproval
+id: DANDI:000932/draft
+identifier: DANDI:000932
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000932/versions/draft/assets/
+name: An electroencephalogram microdisplay to visualize neuronal activity on the brain
+  surface
+protocol: []
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.6
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000932/draft
+version: draft
+wasGeneratedBy:
+- identifier: NIBIB DP2-EB029757
+  name: Bringing Light to Functional Mapping in Resective Neurosurgery
+  schemaKey: Project
+- identifier: 1R01NS123655-01
+  name: Integration of High Definition Display Technologies with Platinum Nanorod
+    Microelectrodes for Large Scale in-vivo Recording and Stimulation
+  schemaKey: Project
+- identifier: UG3NS123723
+  name: Thin, High-Density, High-Performance, Depth and Surface Microelectrodes for
+    Diagnosis and Treatment of Epilepsy
+  schemaKey: Project
